@@ -5105,5 +5105,95 @@
     "id": 571,
     "projectId": "ee4j.jnosql",
     "username": "genie.jnosql"
+  },
+  {
+    "email": "libersom-bot@eclipse.org",
+    "github.com": {
+      "email": "libersom-bot@eclipse.org",
+      "username": "eclipse-libersom-bot"
+    },
+    "id": 572,
+    "projectId": "automotive.libersom",
+    "username": "genie.libersom"
+  },
+  {
+    "email": "score-verified-bot@eclipse.org",
+    "github.com": {
+      "email": "score-verified-bot@eclipse.org",
+      "username": "eclipse-score-verified-bot"
+    },
+    "id": 573,
+    "projectId": "automotive.score-verified",
+    "username": "genie.score-verified"
+  },
+  {
+    "email": "sysdac-bot@eclipse.org",
+    "github.com": {
+      "email": "sysdac-bot@eclipse.org",
+      "username": "eclipse-sysdac-bot"
+    },
+    "id": 574,
+    "projectId": "automotive.sysdac",
+    "username": "genie.sysdac"
+  },
+  {
+    "email": "fastbelt-bot@eclipse.org",
+    "github.com": {
+      "email": "fastbelt-bot@eclipse.org",
+      "username": "eclipse-fastbelt-bot"
+    },
+    "id": 575,
+    "projectId": "ecd.fastbelt",
+    "username": "genie.fastbelt"
+  },
+  {
+    "email": "coffeebuilder-bot@eclipse.org",
+    "github.com": {
+      "email": "coffeebuilder-bot@eclipse.org",
+      "username": "eclipse-coffeebuilder-bot"
+    },
+    "id": 576,
+    "projectId": "ee4j.coffeebuilder",
+    "username": "genie.coffeebuilder"
+  },
+  {
+    "email": "inception-bot@eclipse.org",
+    "github.com": {
+      "email": "inception-bot@eclipse.org",
+      "username": "eclipse-inception-bot"
+    },
+    "id": 577,
+    "projectId": "technology.inception",
+    "username": "genie.inception"
+  },
+  {
+    "email": "oie-bot@eclipse.org",
+    "github.com": {
+      "email": "oie-bot@eclipse.org",
+      "username": "eclipse-oie-bot"
+    },
+    "id": 578,
+    "projectId": "technology.oie",
+    "username": "genie.oie"
+  },
+  {
+    "email": "scintx-bot@eclipse.org",
+    "github.com": {
+      "email": "scintx-bot@eclipse.org",
+      "username": "eclipse-scintx-bot"
+    },
+    "id": 579,
+    "projectId": "technology.scintx",
+    "username": "genie.scintx"
+  },
+  {
+    "email": "wisteria-dataviz-bot@eclipse.org",
+    "github.com": {
+      "email": "wisteria-dataviz-bot@eclipse.org",
+      "username": "eclipse-wisteria-dataviz-bot"
+    },
+    "id": 580,
+    "projectId": "technology.wisteria-dataviz",
+    "username": "genie.wisteria-dataviz"
   }
 ]
