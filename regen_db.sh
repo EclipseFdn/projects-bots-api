@@ -48,7 +48,7 @@ git add bots.db.json
 git commit -m "Update bots.db.json"
 git push
 
-echo "* Commit should trigger a build of https://foundation.eclipse.org/ci/webdev/job/projects-bots-api/job/master..."
+echo "* Commit should trigger a build of https://foundation.eclipse.org/ci/webdev/job/projects-bots-api/job/master ..."
 echo
 echo "* TODO: Wait for the build to finish..."
 printf "* TODO: Double check that bot account has been added to API (https://api.eclipse.org/bots)...\n"
