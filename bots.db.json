@@ -5195,5 +5195,14 @@
     "id": 580,
     "projectId": "technology.wisteria-dataviz",
     "username": "genie.wisteria-dataviz"
+  },
+  {
+    "gitlab.eclipse.org": {
+      "email": "sdv-bot@eclipse.org",
+      "username": "sdv-bot"
+    },
+    "id": 581,
+    "projectId": "foundation-internal.wg.sdv",
+    "username": "genie.sdv"
   }
 ]
